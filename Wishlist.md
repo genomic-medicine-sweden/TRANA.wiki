@@ -1,6 +1,8 @@
 https://github.com/genomic-medicine-sweden/gms_16S
+
 Pipeline för taxonomisk klassificering av bakterier utifrån 16S reads. Pipelinen använder sig av ”EMU” som är en  klassificerare som är optimerad för nanopore-reads. EMU har även stöd för short reads och pac-bio och tanken är att gms_16S ska kunna använda short reads och pacbio också.
 EMU är resurskrävande så höga threads-antal är rekommenderat. 
+
 gms_16S för nanopore-reads har stöd för följande:
 
 Saker man kan lägga till eller arbeta på i pipelinen.
