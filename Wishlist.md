@@ -80,4 +80,6 @@ executor {
     }
 }
 ￼
-Figur 1: Hur gms_16S ser ut när det är klart. Här kördes 315 prover. E-mail hade aktiverats och skickades när allt var klart. debug = true var satt på emu´s modul, därav syns ”Unassigned read count”, ”assigned read count” och ”Number of EM iterations”. debug kan kommenteras i modulens kod så det inte printas. 
+
+Figur 1:
+Hur gms_16S ser ut när det är klart. Här kördes 315 prover. E-mail hade aktiverats och skickades när allt var klart. debug = true var satt på emu´s modul, därav syns ”Unassigned read count”, ”assigned read count” och ”Number of EM iterations”. debug kan kommenteras i modulens kod så det inte printas. 
