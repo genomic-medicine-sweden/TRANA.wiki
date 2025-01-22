@@ -50,3 +50,4 @@ Attending: Frans, Katarina, Ryan, Sofia, Samuel
 
 - [ ] Check through issues and add labels for release 1.0, and please add opinions.
 - [ ] Check if we can have the GMS bioinfo meeting before lunch?
+- [ ] Create poll for new project name (given that ITS will be included etc)
