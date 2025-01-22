@@ -1,4 +1,6 @@
-## Meeting 2024-01-22
+## Meeting 2025-01-22
+
+Time: 10-11+
 
 Attending: Frans, Katarina, Ryan, Sofia, Samuel
 
