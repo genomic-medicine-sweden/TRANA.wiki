@@ -28,6 +28,8 @@ Attending: Frans, Katarina, Ryan, Sofia, Samuel
     - Mårten: Coordinating
   - Stockholm:
     - 1-1.5 FTE (Sofia + Samuel)
+  - Lund:
+    - Primarily Ryan. 16S on the backburner (10-20%). Will ramp up closer to the deadline.
 
 - How will the different nodes run in production?
   - Stockholm: Implementation in CG Stockholm infrastructure / NF Tower. (Need an update to infrastructure to receive data sequenced outside CG, at the hospital)
@@ -44,10 +46,5 @@ Attending: Frans, Katarina, Ryan, Sofia, Samuel
 
 ### Actions
 
-- Check through issues and add labels for release 1.0, and please add opinions.
-  - Lund:
-    - Primarily Ryan. 16S on the backburner (10-20%). Will ramp up closer to the deadline.
-
-### Next meeting?
-
-- Check if we can have the GMS bioinfo meeting before lunch?
+- [ ] Check through issues and add labels for release 1.0, and please add opinions.
+- [ ] Check if we can have the GMS bioinfo meeting before lunch?
