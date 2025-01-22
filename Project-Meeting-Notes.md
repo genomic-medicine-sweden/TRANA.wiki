@@ -32,9 +32,9 @@ Attending: Frans, Katarina, Ryan, Sofia, Samuel
     - Primarily Ryan. 16S on the backburner (10-20%). Will ramp up closer to the deadline.
 
 - How will the different nodes run in production?
-  - Stockholm: Implementation in CG Stockholm infrastructure / NF Tower. (Need an update to infrastructure to receive data sequenced outside CG, at the hospital)
   - Lund: Local infrastructure (dev / production server)
   - Örebro: Local infrastructure. Have had good results with the current version.
+  - Stockholm: Implementation in CG Stockholm infrastructure / NF Tower. (Need an update to infrastructure to receive data sequenced outside CG, at the hospital)
 
 - Has there been a proper release?
   - Frans: Not yet. To be decided when and how to release 1.0.
