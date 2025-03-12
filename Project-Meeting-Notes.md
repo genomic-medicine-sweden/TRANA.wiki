@@ -8,10 +8,9 @@ coordinate around all the problems that are produced when the nf-core template m
  - Sofia created emu_abundance to nf-core. So that it can be fetched by others. 
  - Ryan added things like versioning to local scripts, structural things, adaptations to make it easier for others to work with e.t.c . Has a major PR waiting.  
 
-Samuel preferres merge with rebase 
-Samuel will have a git presentation. possibly next thursday. 
+Discussion regarding what kind of merge we should use. Samuel preferres merge with rebase. Samuel will have a git presentation. Possibly next thursday. 
 
-MikroTax name discussion
+Name discussion
   - "TACO"-But still possible to come with changes until. MicroClassifier.   
   - People like TACO. TACO is the new name preliminairy.
 
