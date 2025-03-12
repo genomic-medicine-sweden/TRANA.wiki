@@ -1,5 +1,5 @@
 ## Meeting 2025-03-12
-Attending: Samuel, Ryan, Sofia, Ida,Frans
+Attending: Samuel, Ryan, Sofia, Ida, Mårten, Frans
 
 Sofia har jobbat med att göra om moduler
 coordinate around all the problems that are produced when the nf-core template merge is coming. 
