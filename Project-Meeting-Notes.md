@@ -1,3 +1,20 @@
+## Meeting 2025-03-12
+Attending: Samuel, Ryan, Sofia, Ida,Frans
+
+Sofia har jobbat med att göra om moduler
+coordinate around all the problems that are produced when the nf-core template merge is coming. 
+ - Nice to do the name change at the same time. MikroTax. 
+ - Tag a 0.2 for ryans PR. After that Samuel will merge his.
+ - Sofia wrote emu_abundance to nf-core. So that it can be fetched by others. 
+ - Ryan added things like versioning to local scripts. Has a major PR waiting.  
+
+Samuel preferres merge with rebase 
+Samuel will have a git presentation. possibly next thursday. 
+
+MikroTax
+  - MikroTax preliminärt: But still possible to come with changes until. MicroClassifier. TACO.   
+  - People like TACO. 
+
 ## Meeting 2025-01-22
 
 Time: 10-11+
