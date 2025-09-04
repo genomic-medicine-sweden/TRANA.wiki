@@ -12,7 +12,7 @@ When you want to merge a Pull Request branch to the `dev` branch, and if dev has
 
 ## Rule 2: Only get things into main via dev
 
-Never merge directly into main, as this will make main and dev diverge.
+Never merge PR branches directly into main, as this will make main and dev diverge.
 
 ## Rule 3: Merge dev into main often
 
