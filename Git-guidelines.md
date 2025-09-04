@@ -1,8 +1,8 @@
 Below are a couple of guidelines or "rules" to how to manage merges of branches while avoiding creating complicated situations with merge conflicts, diverged histories and more.
 
-## Rule 1: Squash-merge (or Rebase) all PR branches
+## Rule 1: Squash-merge (or Rebase) all PR branches into `dev`
 
-When you want to merge a Pull Request branch to the dev branch, and if dev has progressed since you created your branch from it, you will need to either:
+When you want to merge a Pull Request branch to the `dev` branch, and if dev has progressed since you created your branch from it, you will need to either:
 
 1. "Squash and merge" your PR into dev
   - That is, choose "Squash and merge" in the GitHub interface, when merging.
