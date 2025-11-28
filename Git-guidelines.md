@@ -18,8 +18,10 @@ Never merge PR branches directly into main, as this will make main and dev diver
 
 We encourage to merge dev into main frequently and making new patch releases, rather than piling up a lot of changes, as this otherwise makes people want to merge certain things directly to main (see Rule 2).
 
-## Rule 4: Only do normal merge from dev to main - not rebase
+## Rule 4: Only do normal merge from dev to main - not rebase - and no squashing
 
 Since main and dev will be up to date, they can be updated with a normal merge without even resulting in a merge-commit.
 
 Do not rebase dev on main, since this introduces the risk that the committer field of the commits might change slightly, causing the commits to get different hashes, which in turn leads to diverged history between dev and main (even though the same code changes are in both).
+
+Note: It is also very important NOT to do squashing between dev and main, since this causes potential history rewrite, which will make main and dev diverge.
